@@ -1,4 +1,4 @@
-from hero import CLASSES, create_hero, show_stats
+gitfrom hero import CLASSES, create_hero, show_stats
 
 
 def main():
